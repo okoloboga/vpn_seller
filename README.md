@@ -1,7 +1,4 @@
-## JeskoVPN Bot
-
-JeskoVPN is a Telegram bot (@JeskoVPN_bot) designed to provide a seamless experience for purchasing and managing Outline VPN keys. Built with a robust FastAPI backend and powered by Aiogram and Fluentogram for localization, it supports payments via YooKassa, CryptoBot, and Telegram Stars. The bot includes a comprehensive admin panel, a referral system, and automated contests, all deployed effortlessly using Docker Compose.
-
+## VPN seller Bot
 ### 🌟 Features
 
 #### VPN Key Purchase: 
